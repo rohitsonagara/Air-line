@@ -1946,4 +1946,7 @@ footer .social {
 .part-content-two ,.part-content{
   display: none;
 }
+.left-side ul li {
+    margin-top: 13px;
+}
 }
