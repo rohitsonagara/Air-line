@@ -1515,8 +1515,8 @@ header nav ul a ,a.location ,.right p a ,.side a {
     width: auto;
 }
 .part-content-three, .part-content-four {
-    padding: 0px 35px;
-    top: 73%;
+    padding: 0px 11px;
+    top: 42%;
 }
 .part-content-two {
     
@@ -1529,6 +1529,10 @@ header nav ul a ,a.location ,.right p a ,.side a {
   header .left .logo img {
     width: 80px;
   }
+  .part-content-three, .part-content-four {
+    padding: 0px 11px;
+    top: 76%;
+}
   .banner-section ,.section-two ,.section-three ,.section-four ,.section-five ,.section-seven ,.section-nine ,footer {
     padding-top: 60px;
     padding-bottom: 60px;
@@ -1590,6 +1594,11 @@ header nav ul a ,a.location ,.right p a ,.side a {
   header nav ,header .right {
     display: none;
 }
+
+.part-content-three, .part-content-four {
+    padding: 0px 23px;
+    top: 68%;
+}
 header {
     margin-top: 0px; 
 }
@@ -1647,9 +1656,8 @@ header.container {
  
 }
 .part-content-two {
-    position: absolute;
     padding: 0px 15px;
-    top: 36%;
+    top: 30%;
 }
 .part-content {
     padding: 0 33px;
@@ -1670,7 +1678,7 @@ header.container {
 }
 }
 
-@media(max-width: 768px){
+@media(max-width: 767px){
   .banner-section, .section-two, .section-three, .section-four, .section-five, .section-seven, .section-nine, .section-eight
   ,footer {
     padding-top: 40px;
@@ -1846,11 +1854,15 @@ footer .social {
 }
 }
 
-@media(max-width: 640px){
+@media(max-width: 639px){
   .banner-section .max .flex .text h1 span ,.banner-section .max .flex .text h1 span:last-child ,h1 {
     font-size: 30px;
     line-height: 40px;
     
+}
+.part-content-three, .part-content-four {
+    padding: 0px 9px;
+    top: 37%;
 }
 .section-three .box {
     width: 100%;
@@ -1865,7 +1877,7 @@ footer .social {
     margin: 8px auto 0;
 }
 }
-@media(max-width: 480px){
+@media(max-width: 479px){
   .section-two .tabs ul li a span {
     font-size: 14px;
     line-height: 16px;
